@@ -29,4 +29,4 @@ Berdasarkan kajian terhadap lima penelitian terdahulu, penerapan machine learnin
 | Diskriminasi kelas | ROC-AUC | Analisis tambahan jika label dan probabilitas memenuhi syarat. |
 
 **PPT RISET INFORMATIKA**
-https://canva.link/keoq98ykkbbzzt1
+https://canva.link/vx3tsm80ru5caq6
